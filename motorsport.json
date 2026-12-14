@@ -1,0 +1,2019 @@
+{
+  "version": 2,
+  "sports": [
+    {
+      "id": "motorsport",
+      "name": "Motorsport",
+      "icon": "🏁",
+      "color": "#E10600"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "f1",
+      "sportId": "motorsport",
+      "name": "Formule 1",
+      "color": "#E10600"
+    },
+    {
+      "id": "f2",
+      "sportId": "motorsport",
+      "name": "Formule 2",
+      "color": "#0090D0"
+    },
+    {
+      "id": "motogp",
+      "sportId": "motorsport",
+      "name": "MotoGP",
+      "color": "#2D5BFF"
+    },
+    {
+      "id": "wec",
+      "sportId": "motorsport",
+      "name": "WEC",
+      "color": "#00A19C"
+    },
+    {
+      "id": "wrc",
+      "sportId": "motorsport",
+      "name": "WRC",
+      "color": "#FF8A00"
+    },
+    {
+      "id": "dakar",
+      "sportId": "motorsport",
+      "name": "Rallye Dakar",
+      "color": "#C9A227"
+    },
+    {
+      "id": "tt",
+      "sportId": "motorsport",
+      "name": "Isle of Man TT",
+      "color": "#2E9E44"
+    },
+    {
+      "id": "endurance",
+      "sportId": "motorsport",
+      "name": "24h a 12h závody",
+      "color": "#8E5CF7"
+    },
+    {
+      "id": "special",
+      "sportId": "motorsport",
+      "name": "Speciály",
+      "color": "#E0418F"
+    }
+  ],
+  "events": [
+    {
+      "id": "dakar-2027",
+      "name": "Rallye Dakar 2027",
+      "circuit": "Loulé → Marrákeš",
+      "country": "Portugalsko / Maroko",
+      "trackTimeZone": "Africa/Casablanca",
+      "start": "2027-01-09",
+      "end": "2027-01-23",
+      "tentative": false,
+      "notes": "Prolog + 12 etap · termín ještě schvaluje FIA",
+      "url": "https://www.dakar.com/en",
+      "sessions": [],
+      "competition": "dakar"
+    },
+    {
+      "id": "wrc-2027-01",
+      "name": "Rallye Monte Carlo",
+      "circuit": "",
+      "country": "Monako / Francie",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "tentative": false,
+      "notes": "Asfalt, sníh a led",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "end-daytona-2027",
+      "name": "24 h Daytona",
+      "circuit": "Daytona International Speedway",
+      "country": "USA",
+      "trackTimeZone": "America/New_York",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "tentative": false,
+      "notes": "65. ročník · start v sobotu",
+      "url": "https://www.imsa.com",
+      "sessions": [],
+      "competition": "endurance"
+    },
+    {
+      "id": "wrc-2027-02",
+      "name": "Rally Sweden",
+      "circuit": "",
+      "country": "Švédsko",
+      "trackTimeZone": "Europe/Stockholm",
+      "start": "2027-02-18",
+      "end": "2027-02-21",
+      "tentative": false,
+      "notes": "Sníh",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "motogp-2027-01",
+      "name": "VC Thajska",
+      "circuit": "Buriram",
+      "country": "Thajsko",
+      "trackTimeZone": "Asia/Bangkok",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "tentative": false,
+      "notes": "Start éry 850 ccm · Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-01",
+      "name": "VC Bahrajnu",
+      "circuit": "Sakhir",
+      "country": "Bahrajn",
+      "trackTimeZone": "Asia/Bahrain",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "tentative": false,
+      "notes": "Sprint víkend · Blízký východ – termín se může změnit",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-03-12T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-03-12T15:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-03-13T12:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-03-13T16:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-03-14T15:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-01",
+      "name": "F2 Bahrajn",
+      "circuit": "Sakhir",
+      "country": "Bahrajn",
+      "trackTimeZone": "Asia/Bahrain",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "tentative": false,
+      "notes": "Start sezóny · Blízký východ, termín se může změnit · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-02",
+      "name": "VC Kataru",
+      "circuit": "Lusail",
+      "country": "Katar",
+      "trackTimeZone": "Asia/Qatar",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wrc-2027-03",
+      "name": "Safari Rally Kenya",
+      "circuit": "",
+      "country": "Keňa",
+      "trackTimeZone": "Africa/Nairobi",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "tentative": false,
+      "notes": "Šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-02",
+      "name": "VC Saúdské Arábie",
+      "circuit": "Džidda",
+      "country": "Saúdská Arábie",
+      "trackTimeZone": "Asia/Riyadh",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "tentative": false,
+      "notes": "Blízký východ – termín se může změnit",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-03-19T13:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-03-19T17:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-03-20T13:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-03-20T17:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-03-21T18:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-02",
+      "name": "F2 Saúdská Arábie",
+      "circuit": "Džidda",
+      "country": "Saúdská Arábie",
+      "trackTimeZone": "Asia/Riyadh",
+      "start": "2027-03-19",
+      "end": "2027-03-21",
+      "tentative": false,
+      "notes": "Rychlý městský okruh · Blízký východ, termín se může změnit · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "wec-2027-01",
+      "name": "Qatar 1812 km",
+      "circuit": "Lusail",
+      "country": "Katar",
+      "trackTimeZone": "Asia/Qatar",
+      "start": "2027-03-27",
+      "end": "2027-03-27",
+      "tentative": false,
+      "notes": "Sobota",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "f1-2027-03",
+      "name": "VC Austrálie",
+      "circuit": "Melbourne",
+      "country": "Austrálie",
+      "trackTimeZone": "Australia/Melbourne",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-04-02T01:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-04-02T05:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-04-03T01:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-04-03T05:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-04-04T05:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-03",
+      "name": "F2 Austrálie",
+      "circuit": "Melbourne",
+      "country": "Austrálie",
+      "trackTimeZone": "Australia/Melbourne",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-03",
+      "name": "VC Brazílie",
+      "circuit": "Goiânia",
+      "country": "Brazílie",
+      "trackTimeZone": "America/Sao_Paulo",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wrc-2027-04",
+      "name": "Croatia Rally",
+      "circuit": "",
+      "country": "Chorvatsko",
+      "trackTimeZone": "Europe/Zagreb",
+      "start": "2027-04-08",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "Asfalt",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-04",
+      "name": "VC Japonska",
+      "circuit": "Suzuka",
+      "country": "Japonsko",
+      "trackTimeZone": "Asia/Tokyo",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-04-09T02:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-04-09T06:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-04-10T02:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-04-10T06:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-04-11T06:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-04",
+      "name": "VC Argentiny",
+      "circuit": "Buenos Aires",
+      "country": "Argentina",
+      "trackTimeZone": "America/Argentina/Buenos_Aires",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "Nový okruh · Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "end-12hspa-2027",
+      "name": "12 h Spa",
+      "circuit": "Spa-Francorchamps",
+      "country": "Belgie",
+      "trackTimeZone": "Europe/Brussels",
+      "start": "2027-04-10",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "Michelin 24H Series · závod ve dvou částech",
+      "url": "https://www.24hseries.com",
+      "sessions": [],
+      "competition": "endurance"
+    },
+    {
+      "id": "wec-2027-02",
+      "name": "6 h Imoly",
+      "circuit": "Imola",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-04-11",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "f1-2027-05",
+      "name": "VC Číny",
+      "circuit": "Šanghaj",
+      "country": "Čína",
+      "trackTimeZone": "Asia/Shanghai",
+      "start": "2027-04-16",
+      "end": "2027-04-18",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-04-16T05:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-04-16T09:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-04-17T04:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-04-17T08:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-04-18T07:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-05",
+      "name": "VC Ameriky",
+      "circuit": "Austin (COTA)",
+      "country": "USA",
+      "trackTimeZone": "America/Chicago",
+      "start": "2027-04-23",
+      "end": "2027-04-25",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wec-2027-03",
+      "name": "6 h Silverstone",
+      "circuit": "Silverstone",
+      "country": "Velká Británie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-04-25",
+      "end": "2027-04-25",
+      "tentative": false,
+      "notes": "Návrat po 8 letech",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "f1-2027-06",
+      "name": "VC Miami",
+      "circuit": "Miami",
+      "country": "USA",
+      "trackTimeZone": "America/New_York",
+      "start": "2027-04-30",
+      "end": "2027-05-02",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-04-30T17:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-04-30T21:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-05-01T16:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-05-01T20:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-05-02T20:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "spc-nw200-2027",
+      "name": "North West 200",
+      "circuit": "Triangle",
+      "country": "Severní Irsko",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-06",
+      "end": "2027-05-08",
+      "tentative": true,
+      "notes": "Silniční motocyklové závody · přesný termín zatím nepotvrzen",
+      "url": "https://northwest200.co.uk",
+      "sessions": [],
+      "competition": "special"
+    },
+    {
+      "id": "wrc-2027-05",
+      "name": "Rally Islas Canarias",
+      "circuit": "",
+      "country": "Kanárské ostrovy",
+      "trackTimeZone": "Atlantic/Canary",
+      "start": "2027-05-06",
+      "end": "2027-05-09",
+      "tentative": false,
+      "notes": "Asfalt",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "motogp-2027-06",
+      "name": "VC Španělska",
+      "circuit": "Jerez",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-05-07",
+      "end": "2027-05-09",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "motogp-2027-07",
+      "name": "VC Francie",
+      "circuit": "Le Mans",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-05-14",
+      "end": "2027-05-16",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wec-2027-04",
+      "name": "6 h Spa",
+      "circuit": "Spa-Francorchamps",
+      "country": "Belgie",
+      "trackTimeZone": "Europe/Brussels",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "tentative": false,
+      "notes": "Sobota",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "f2-2027-04",
+      "name": "F2 Kanada",
+      "circuit": "Montreal",
+      "country": "Kanada",
+      "trackTimeZone": "America/Toronto",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "tentative": false,
+      "notes": "sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "f1-2027-07",
+      "name": "VC Kanady",
+      "circuit": "Montreal",
+      "country": "Kanada",
+      "trackTimeZone": "America/Toronto",
+      "start": "2027-05-21",
+      "end": "2027-05-23",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-05-21T16:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-05-21T20:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-05-22T16:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-05-22T20:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-05-23T19:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-08",
+      "name": "VC Itálie",
+      "circuit": "Mugello",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-05-28",
+      "end": "2027-05-30",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "end-24hnur-2027",
+      "name": "24 h Nürburgring",
+      "circuit": "Nordschleife",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-05-29",
+      "end": "2027-05-30",
+      "tentative": false,
+      "notes": "Start v sobotu · 100. výročí Nürburgringu",
+      "url": "https://www.24h-rennen.de",
+      "sessions": [],
+      "competition": "endurance"
+    },
+    {
+      "id": "tt-2027",
+      "name": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "country": "Ostrov Man",
+      "trackTimeZone": "Europe/Isle_of_Man",
+      "start": "2027-05-31",
+      "end": "2027-06-12",
+      "tentative": false,
+      "notes": "Závody od so 5. 6. (Superbike) · 100. Senior TT v pátek 11. 6. · so 12. 6. Sidecar a Sportbike",
+      "url": "https://www.iomttraces.com",
+      "sessions": [],
+      "competition": "tt"
+    },
+    {
+      "id": "f2-2027-05",
+      "name": "F2 Monako",
+      "circuit": "Monte Carlo",
+      "country": "Monako",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "tentative": false,
+      "notes": "⭐ Úzké ulice, předjíždění je umění · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "wrc-2027-06",
+      "name": "Rally Japan",
+      "circuit": "",
+      "country": "Japonsko",
+      "trackTimeZone": "Asia/Tokyo",
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "tentative": false,
+      "notes": "Asfalt",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-08",
+      "name": "VC Monaka",
+      "circuit": "Monte Carlo",
+      "country": "Monako",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "tentative": false,
+      "notes": "Sprint víkend · Vůbec první sprint v Monaku",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-06-04T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-06-04T15:00:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-06-05T10:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-06-05T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-06-06T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-09",
+      "name": "VC Katalánska",
+      "circuit": "Barcelona",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wec-2027-05",
+      "name": "24 h Le Mans",
+      "circuit": "Circuit de la Sarthe",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-06-12",
+      "end": "2027-06-13",
+      "tentative": false,
+      "notes": "95. ročník – start v sobotu, cíl v neděli",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "f1-2027-09",
+      "name": "VC Portugalska",
+      "circuit": "Portimão",
+      "country": "Portugalsko",
+      "trackTimeZone": "Europe/Lisbon",
+      "start": "2027-06-18",
+      "end": "2027-06-20",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-06-18T12:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-06-18T16:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-06-19T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-06-19T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-06-20T14:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "wrc-2027-07",
+      "name": "Rallye Akropolis",
+      "circuit": "",
+      "country": "Řecko",
+      "trackTimeZone": "Europe/Athens",
+      "start": "2027-06-24",
+      "end": "2027-06-27",
+      "tentative": false,
+      "notes": "Šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "motogp-2027-10",
+      "name": "VC Nizozemska",
+      "circuit": "Assen",
+      "country": "Nizozemsko",
+      "trackTimeZone": "Europe/Amsterdam",
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "end-24hspa-2027",
+      "name": "24 h Spa",
+      "circuit": "Spa-Francorchamps",
+      "country": "Belgie",
+      "trackTimeZone": "Europe/Brussels",
+      "start": "2027-06-26",
+      "end": "2027-06-27",
+      "tentative": false,
+      "notes": "Start v sobotu · GT3",
+      "url": "https://www.gt-world-challenge-europe.com",
+      "sessions": [],
+      "competition": "endurance"
+    },
+    {
+      "id": "f1-2027-10",
+      "name": "VC Velké Británie",
+      "circuit": "Silverstone",
+      "country": "Velká Británie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-07-02",
+      "end": "2027-07-04",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-07-02T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-07-02T15:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-07-03T11:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-07-03T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-07-04T14:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-06",
+      "name": "F2 Velká Británie",
+      "circuit": "Silverstone",
+      "country": "Velká Británie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-07-02",
+      "end": "2027-07-04",
+      "tentative": false,
+      "notes": "⭐ Rychlý okruh, hodně soubojů · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "wrc-2027-08",
+      "name": "Rally d'Italia",
+      "circuit": "",
+      "country": "Řím",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-07-08",
+      "end": "2027-07-11",
+      "tentative": false,
+      "notes": "Asfalt",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-11",
+      "name": "VC Rakouska",
+      "circuit": "Spielberg",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-07-09T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-07-09T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-07-10T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-07-10T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-07-11T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-07",
+      "name": "F2 Rakousko",
+      "circuit": "Spielberg",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "tentative": false,
+      "notes": "sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-11",
+      "name": "VC Německa",
+      "circuit": "Sachsenring",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wec-2027-06",
+      "name": "6 h São Paula",
+      "circuit": "Interlagos",
+      "country": "Brazílie",
+      "trackTimeZone": "America/Sao_Paulo",
+      "start": "2027-07-11",
+      "end": "2027-07-11",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "motogp-2027-12",
+      "name": "VC České republiky",
+      "circuit": "Brno",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-07-16",
+      "end": "2027-07-18",
+      "tentative": false,
+      "notes": "Domácí závod! · Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wrc-2027-09",
+      "name": "Rally Estonia",
+      "circuit": "",
+      "country": "Estonsko",
+      "trackTimeZone": "Europe/Tallinn",
+      "start": "2027-07-22",
+      "end": "2027-07-25",
+      "tentative": false,
+      "notes": "Šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-12",
+      "name": "VC Belgie",
+      "circuit": "Spa-Francorchamps",
+      "country": "Belgie",
+      "trackTimeZone": "Europe/Brussels",
+      "start": "2027-07-23",
+      "end": "2027-07-25",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-07-23T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-07-23T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-07-24T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-07-24T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-07-25T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "wrc-2027-10",
+      "name": "Rally Finland",
+      "circuit": "",
+      "country": "Finsko",
+      "trackTimeZone": "Europe/Helsinki",
+      "start": "2027-07-29",
+      "end": "2027-08-01",
+      "tentative": false,
+      "notes": "Šotolina, skoky",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-13",
+      "name": "VC Maďarska",
+      "circuit": "Hungaroring",
+      "country": "Maďarsko",
+      "trackTimeZone": "Europe/Budapest",
+      "start": "2027-07-30",
+      "end": "2027-08-01",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-07-30T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-07-30T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-07-31T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-07-31T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-08-01T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-13",
+      "name": "VC Velké Británie",
+      "circuit": "Silverstone",
+      "country": "Velká Británie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-08-13",
+      "end": "2027-08-15",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "spc-barum-2027",
+      "name": "Barum Czech Rally Zlín",
+      "circuit": "Zlín",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-08-13",
+      "end": "2027-08-15",
+      "tentative": true,
+      "notes": "ERC · přesný termín zatím nepotvrzen (tradičně v polovině srpna)",
+      "url": "https://www.czechrally.com",
+      "sessions": [],
+      "competition": "special"
+    },
+    {
+      "id": "wrc-2027-11",
+      "name": "Rally US",
+      "circuit": "",
+      "country": "Tennessee / Kentucky",
+      "trackTimeZone": "America/New_York",
+      "start": "2027-08-26",
+      "end": "2027-08-29",
+      "tentative": false,
+      "notes": "Nová rallye · šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "motogp-2027-14",
+      "name": "VC Rakouska",
+      "circuit": "Spielberg",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-08-27",
+      "end": "2027-08-29",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-14",
+      "name": "VC Itálie",
+      "circuit": "Monza",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-09-03",
+      "end": "2027-09-05",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-09-03T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-09-03T14:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-09-04T10:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-09-04T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-09-05T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-08",
+      "name": "F2 Itálie",
+      "circuit": "Monza",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-09-03",
+      "end": "2027-09-05",
+      "tentative": false,
+      "notes": "⭐ Chrám rychlosti, vlečení a souboje do 1. zatáčky · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "f1-2027-15",
+      "name": "VC Španělska",
+      "circuit": "Madrid",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-09-10",
+      "end": "2027-09-12",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-09-10T11:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-09-10T15:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-09-11T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-09-11T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-09-12T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-09",
+      "name": "F2 Španělsko",
+      "circuit": "Madrid",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-09-10",
+      "end": "2027-09-12",
+      "tentative": false,
+      "notes": "sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-15",
+      "name": "VC San Marina",
+      "circuit": "Misano",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-09-10",
+      "end": "2027-09-12",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wec-2027-07",
+      "name": "Lone Star Le Mans",
+      "circuit": "Austin (COTA)",
+      "country": "USA",
+      "trackTimeZone": "America/Chicago",
+      "start": "2027-09-12",
+      "end": "2027-09-12",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "motogp-2027-16",
+      "name": "VC Aragonie",
+      "circuit": "MotorLand Aragón",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-09-17",
+      "end": "2027-09-19",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-16",
+      "name": "VC Ázerbájdžánu",
+      "circuit": "Baku",
+      "country": "Ázerbájdžán",
+      "trackTimeZone": "Asia/Baku",
+      "start": "2027-09-24",
+      "end": "2027-09-26",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-09-24T08:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-09-24T12:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-09-25T08:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-09-25T12:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-09-26T11:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-10",
+      "name": "F2 Ázerbájdžán",
+      "circuit": "Baku",
+      "country": "Ázerbájdžán",
+      "trackTimeZone": "Asia/Baku",
+      "start": "2027-09-24",
+      "end": "2027-09-26",
+      "tentative": false,
+      "notes": "⭐ Městský okruh, safety cary a chaos · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "wec-2027-08",
+      "name": "6 h Fuji",
+      "circuit": "Fuji Speedway",
+      "country": "Japonsko",
+      "trackTimeZone": "Asia/Tokyo",
+      "start": "2027-09-26",
+      "end": "2027-09-26",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "wrc-2027-12",
+      "name": "Rally Scotland",
+      "circuit": "",
+      "country": "Skotsko",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-09-30",
+      "end": "2027-10-03",
+      "tentative": false,
+      "notes": "Nová rallye · šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-17",
+      "name": "VC Turecka",
+      "circuit": "Istanbul Park",
+      "country": "Turecko",
+      "trackTimeZone": "Europe/Istanbul",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-10-01T10:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-10-01T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-10-02T09:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-10-02T13:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-10-03T12:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-11",
+      "name": "F2 Turecko",
+      "circuit": "Istanbul Park",
+      "country": "Turecko",
+      "trackTimeZone": "Europe/Istanbul",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "tentative": false,
+      "notes": "Nový okruh pro F2 · čeká na homologaci FIA · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-17",
+      "name": "VC Portugalska",
+      "circuit": "Portimão",
+      "country": "Portugalsko",
+      "trackTimeZone": "Europe/Lisbon",
+      "start": "2027-10-01",
+      "end": "2027-10-03",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-18",
+      "name": "VC Singapuru",
+      "circuit": "Marina Bay",
+      "country": "Singapur",
+      "trackTimeZone": "Asia/Singapore",
+      "start": "2027-10-08",
+      "end": "2027-10-10",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-10-08T09:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-10-08T13:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-10-09T09:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-10-09T13:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-10-10T12:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-18",
+      "name": "VC Japonska",
+      "circuit": "Motegi",
+      "country": "Japonsko",
+      "trackTimeZone": "Asia/Tokyo",
+      "start": "2027-10-15",
+      "end": "2027-10-17",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wrc-2027-13",
+      "name": "Rally del Paraguay",
+      "circuit": "",
+      "country": "Paraguay",
+      "trackTimeZone": "America/Asuncion",
+      "start": "2027-10-21",
+      "end": "2027-10-24",
+      "tentative": false,
+      "notes": "Šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-19",
+      "name": "VC USA",
+      "circuit": "Austin (COTA)",
+      "country": "USA",
+      "trackTimeZone": "America/Chicago",
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-10-22T17:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-10-22T21:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-10-23T17:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-10-23T21:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-10-24T20:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "motogp-2027-19",
+      "name": "VC Malajsie",
+      "circuit": "Sepang",
+      "country": "Malajsie",
+      "trackTimeZone": "Asia/Kuala_Lumpur",
+      "start": "2027-10-22",
+      "end": "2027-10-24",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-20",
+      "name": "VC Mexika",
+      "circuit": "Mexico City",
+      "country": "Mexiko",
+      "trackTimeZone": "America/Mexico_City",
+      "start": "2027-10-29",
+      "end": "2027-10-31",
+      "tentative": false,
+      "notes": "",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-10-29T17:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-10-29T21:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-10-30T17:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-10-30T21:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-10-31T20:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-12",
+      "name": "F2 Mexiko",
+      "circuit": "Mexico City",
+      "country": "Mexiko",
+      "trackTimeZone": "America/Mexico_City",
+      "start": "2027-10-29",
+      "end": "2027-10-31",
+      "tentative": false,
+      "notes": "Nový okruh pro F2 · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "motogp-2027-20",
+      "name": "VC Indonésie",
+      "circuit": "Mandalika",
+      "country": "Indonésie",
+      "trackTimeZone": "Asia/Makassar",
+      "start": "2027-10-29",
+      "end": "2027-10-31",
+      "tentative": false,
+      "notes": "Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "wrc-2027-14",
+      "name": "Rally Chile Biobío",
+      "circuit": "",
+      "country": "Chile",
+      "trackTimeZone": "America/Santiago",
+      "start": "2027-11-04",
+      "end": "2027-11-07",
+      "tentative": false,
+      "notes": "Šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "f1-2027-21",
+      "name": "VC São Paula",
+      "circuit": "Interlagos",
+      "country": "Brazílie",
+      "trackTimeZone": "America/Sao_Paulo",
+      "start": "2027-11-05",
+      "end": "2027-11-07",
+      "tentative": false,
+      "notes": "Sprint víkend",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-11-05T14:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-11-05T18:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-11-06T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-11-06T18:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-11-07T17:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "wec-2027-09",
+      "name": "8 h Bahrajnu",
+      "circuit": "Sakhir",
+      "country": "Bahrajn",
+      "trackTimeZone": "Asia/Bahrain",
+      "start": "2027-11-06",
+      "end": "2027-11-06",
+      "tentative": false,
+      "notes": "Finále sezóny · sobota",
+      "url": "https://www.fiawec.com/en/calendar",
+      "sessions": [],
+      "competition": "wec"
+    },
+    {
+      "id": "motogp-2027-21",
+      "name": "VC Austrálie",
+      "circuit": "Adelaide",
+      "country": "Austrálie",
+      "trackTimeZone": "Australia/Adelaide",
+      "start": "2027-11-12",
+      "end": "2027-11-14",
+      "tentative": false,
+      "notes": "Nový městský okruh · Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-22",
+      "name": "VC Las Vegas",
+      "circuit": "Las Vegas",
+      "country": "USA",
+      "trackTimeZone": "America/Los_Angeles",
+      "start": "2027-11-18",
+      "end": "2027-11-20",
+      "tentative": false,
+      "notes": "Závod v sobotu místního času (u nás v neděli ráno)",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-11-19T00:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "2. trénink",
+          "start": "2027-11-19T04:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "3. trénink",
+          "start": "2027-11-20T00:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-11-20T04:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-11-21T04:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "spc-macau-2027",
+      "name": "Macau Grand Prix",
+      "circuit": "Guia Circuit",
+      "country": "Macao",
+      "trackTimeZone": "Asia/Macau",
+      "start": "2027-11-18",
+      "end": "2027-11-21",
+      "tentative": true,
+      "notes": "FR World Cup, GT World Cup a motocykly · termín zatím nepotvrzen",
+      "url": "https://www.macau.grandprix.gov.mo",
+      "sessions": [],
+      "competition": "special"
+    },
+    {
+      "id": "wrc-2027-15",
+      "name": "Rally Saudi Arabia",
+      "circuit": "",
+      "country": "Saúdská Arábie",
+      "trackTimeZone": "Asia/Riyadh",
+      "start": "2027-11-25",
+      "end": "2027-11-28",
+      "tentative": false,
+      "notes": "Finále sezóny · šotolina",
+      "url": "https://www.wrc.com/en/calendar",
+      "sessions": [],
+      "competition": "wrc"
+    },
+    {
+      "id": "motogp-2027-22",
+      "name": "VC Valencie",
+      "circuit": "Valencie",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-11-26",
+      "end": "2027-11-28",
+      "tentative": false,
+      "notes": "Finále sezóny · Sprint v sobotu, závod v neděli – časy zatím nezveřejněny",
+      "url": "https://www.motogp.com/en/calendar",
+      "sessions": [],
+      "competition": "motogp"
+    },
+    {
+      "id": "f1-2027-23",
+      "name": "VC Kataru",
+      "circuit": "Lusail",
+      "country": "Katar",
+      "trackTimeZone": "Asia/Qatar",
+      "start": "2027-12-03",
+      "end": "2027-12-05",
+      "tentative": false,
+      "notes": "Sprint víkend · Blízký východ – termín se může změnit",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-12-03T13:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-12-03T17:00:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-12-04T14:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-12-04T18:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-12-05T16:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-13",
+      "name": "F2 Katar",
+      "circuit": "Lusail",
+      "country": "Katar",
+      "trackTimeZone": "Asia/Qatar",
+      "start": "2027-12-03",
+      "end": "2027-12-05",
+      "tentative": false,
+      "notes": "Blízký východ, termín se může změnit · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    },
+    {
+      "id": "f1-2027-24",
+      "name": "VC Abú Dhabí",
+      "circuit": "Yas Marina",
+      "country": "SAE",
+      "trackTimeZone": "Asia/Dubai",
+      "start": "2027-12-10",
+      "end": "2027-12-12",
+      "tentative": false,
+      "notes": "Sprint víkend · Finále sezóny · Blízký východ – termín se může změnit",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "sessions": [
+        {
+          "name": "1. trénink",
+          "start": "2027-12-10T09:30:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace na sprint",
+          "start": "2027-12-10T13:30:00Z",
+          "durationMinutes": 45
+        },
+        {
+          "name": "Sprint",
+          "start": "2027-12-11T10:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Kvalifikace",
+          "start": "2027-12-11T14:00:00Z",
+          "durationMinutes": 60
+        },
+        {
+          "name": "Závod",
+          "start": "2027-12-12T13:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ],
+      "competition": "f1"
+    },
+    {
+      "id": "f2-2027-14",
+      "name": "F2 Abú Dhabí",
+      "circuit": "Yas Marina",
+      "country": "SAE",
+      "trackTimeZone": "Asia/Dubai",
+      "start": "2027-12-10",
+      "end": "2027-12-12",
+      "tentative": false,
+      "notes": "⭐ Finále – rozhoduje se o titulu · sprint v sobotu, hlavní závod v neděli",
+      "url": "https://www.fiaformula2.com/Calendar",
+      "sessions": [],
+      "competition": "f2"
+    }
+  ]
+}

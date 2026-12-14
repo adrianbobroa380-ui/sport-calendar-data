@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "sports": [
+    {
+      "id": "esport",
+      "name": "Esport",
+      "icon": "🎮",
+      "color": "#8E5CF7"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "vct-emea",
+      "sportId": "esport",
+      "name": "VCT EMEA (Valorant)",
+      "color": "#FF4655"
+    }
+  ],
+  "events": [
+    {
+      "competition": "vct-emea",
+      "circuit": "Riot Games Arena",
+      "country": "Německo (Berlín)",
+      "trackTimeZone": "Europe/Berlin",
+      "tentative": false,
+      "url": "https://valorantesports.com",
+      "sessions": [],
+      "id": "vct-emea-kickoff-2027-w1",
+      "name": "Kickoff – 1. týden",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "notes": "Start turnaje · 12 týmů, triple elimination · dvojice a časy zápasů k upřesnění"
+    },
+    {
+      "competition": "vct-emea",
+      "circuit": "Riot Games Arena",
+      "country": "Německo (Berlín)",
+      "trackTimeZone": "Europe/Berlin",
+      "tentative": false,
+      "url": "https://valorantesports.com",
+      "sessions": [],
+      "id": "vct-emea-kickoff-2027-w2",
+      "name": "Kickoff – 2. týden",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "notes": "Pokračuje horní, střední a dolní pavouk · dvojice a časy k upřesnění"
+    },
+    {
+      "competition": "vct-emea",
+      "circuit": "Riot Games Arena",
+      "country": "Německo (Berlín)",
+      "trackTimeZone": "Europe/Berlin",
+      "tentative": false,
+      "url": "https://valorantesports.com",
+      "sessions": [],
+      "id": "vct-emea-kickoff-2027-w3",
+      "name": "Kickoff – 3. týden",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "notes": "Vyřazovací zápasy · dvojice a časy k upřesnění"
+    },
+    {
+      "competition": "vct-emea",
+      "circuit": "Riot Games Arena",
+      "country": "Německo (Berlín)",
+      "trackTimeZone": "Europe/Berlin",
+      "tentative": false,
+      "url": "https://valorantesports.com",
+      "sessions": [],
+      "id": "vct-emea-kickoff-2027-w4",
+      "name": "Kickoff – finálový týden",
+      "start": "2027-02-04",
+      "end": "2027-02-06",
+      "notes": "Finále dolního pavouka rozhodne o 3. místenku na Masters Seoul · dvojice a časy k upřesnění"
+    },
+    {
+      "competition": "vct-emea",
+      "circuit": "Riot Games Arena",
+      "country": "Německo (Berlín)",
+      "trackTimeZone": "Europe/Berlin",
+      "tentative": false,
+      "url": "https://valorantesports.com",
+      "sessions": [],
+      "id": "vct-emea-kickoff-2027-final",
+      "name": "Kickoff – Grand Final",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "notes": "Bo5 · vítěz horního vs. středního pavouka · vítěz jde na Masters Seoul jako 1. nasazený EMEA · soupeři a čas k upřesnění"
+    }
+  ]
+}

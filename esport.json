@@ -10,13 +10,79 @@
   ],
   "competitions": [
     {
+      "id": "vct-americas",
+      "sportId": "esport",
+      "name": "VCT Americas",
+      "color": "#3B82F6"
+    },
+    {
       "id": "vct-emea",
       "sportId": "esport",
-      "name": "VCT EMEA (Valorant)",
+      "name": "VCT EMEA",
       "color": "#FF4655"
+    },
+    {
+      "id": "vct-pacific",
+      "sportId": "esport",
+      "name": "VCT Pacific",
+      "color": "#14B8A6"
+    },
+    {
+      "id": "vct-china",
+      "sportId": "esport",
+      "name": "VCT China",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "vct-intl",
+      "sportId": "esport",
+      "name": "VCT Masters & Champions",
+      "color": "#A855F7"
     }
   ],
   "events": [
+    {
+      "id": "vct-americas-kickoff-2027",
+      "competition": "vct-americas",
+      "name": "VCT Americas Kickoff",
+      "circuit": "São Paulo",
+      "country": "Brazílie",
+      "trackTimeZone": "America/Sao_Paulo",
+      "start": "2027-01-11",
+      "end": "2027-02-06",
+      "tentative": false,
+      "notes": "12 týmů, triple elimination · top 3 na Masters Seoul · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-pacific-kickoff-2027",
+      "competition": "vct-pacific",
+      "name": "VCT Pacific Kickoff",
+      "circuit": "Bangkok",
+      "country": "Thajsko",
+      "trackTimeZone": "Asia/Bangkok",
+      "start": "2027-01-11",
+      "end": "2027-01-31",
+      "tentative": false,
+      "notes": "12 týmů, triple elimination · top 3 na Masters Seoul · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-china-kickoff-2027",
+      "competition": "vct-china",
+      "name": "VCT China Kickoff",
+      "circuit": "Hangzhou",
+      "country": "Čína",
+      "trackTimeZone": "Asia/Shanghai",
+      "start": "2027-01-14",
+      "end": "2027-02-07",
+      "tentative": true,
+      "notes": "12 týmů, triple elimination · top 3 na Masters Seoul · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
     {
       "competition": "vct-emea",
       "circuit": "Riot Games Arena",
@@ -26,7 +92,7 @@
       "url": "https://valorantesports.com",
       "sessions": [],
       "id": "vct-emea-kickoff-2027-w1",
-      "name": "Kickoff – 1. týden",
+      "name": "VCT EMEA Kickoff – 1. týden",
       "start": "2027-01-14",
       "end": "2027-01-17",
       "notes": "Start turnaje · 12 týmů, triple elimination · dvojice a časy zápasů k upřesnění"
@@ -40,7 +106,7 @@
       "url": "https://valorantesports.com",
       "sessions": [],
       "id": "vct-emea-kickoff-2027-w2",
-      "name": "Kickoff – 2. týden",
+      "name": "VCT EMEA Kickoff – 2. týden",
       "start": "2027-01-21",
       "end": "2027-01-24",
       "notes": "Pokračuje horní, střední a dolní pavouk · dvojice a časy k upřesnění"
@@ -54,7 +120,7 @@
       "url": "https://valorantesports.com",
       "sessions": [],
       "id": "vct-emea-kickoff-2027-w3",
-      "name": "Kickoff – 3. týden",
+      "name": "VCT EMEA Kickoff – 3. týden",
       "start": "2027-01-28",
       "end": "2027-01-31",
       "notes": "Vyřazovací zápasy · dvojice a časy k upřesnění"
@@ -68,7 +134,7 @@
       "url": "https://valorantesports.com",
       "sessions": [],
       "id": "vct-emea-kickoff-2027-w4",
-      "name": "Kickoff – finálový týden",
+      "name": "VCT EMEA Kickoff – finálový týden",
       "start": "2027-02-04",
       "end": "2027-02-06",
       "notes": "Finále dolního pavouka rozhodne o 3. místenku na Masters Seoul · dvojice a časy k upřesnění"
@@ -82,10 +148,164 @@
       "url": "https://valorantesports.com",
       "sessions": [],
       "id": "vct-emea-kickoff-2027-final",
-      "name": "Kickoff – Grand Final",
+      "name": "VCT EMEA Kickoff – Grand Final",
       "start": "2027-02-07",
       "end": "2027-02-07",
       "notes": "Bo5 · vítěz horního vs. středního pavouka · vítěz jde na Masters Seoul jako 1. nasazený EMEA · soupeři a čas k upřesnění"
+    },
+    {
+      "id": "vct-masters-seoul-2027",
+      "competition": "vct-intl",
+      "name": "Masters Seoul",
+      "circuit": "Soul",
+      "country": "Jižní Korea",
+      "trackTimeZone": "Asia/Seoul",
+      "start": "2027-02-20",
+      "end": "2027-03-07",
+      "tentative": false,
+      "notes": "1. Masters sezóny · Swiss fáze + double elimination playoff · finále přesunuto z 3. 3. na 7. 3.",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-americas-cup1-2027",
+      "competition": "vct-americas",
+      "name": "VCT Americas – Stage 1 Cup",
+      "circuit": "Los Angeles → Mexico City",
+      "country": "USA / Mexiko",
+      "trackTimeZone": "America/Los_Angeles",
+      "start": "2027-04-29",
+      "end": "2027-05-23",
+      "tentative": true,
+      "notes": "12 týmů · 2 týdny v Riot Games Arena (LA), finálový víkend v Mexico City · top 3 na Masters València · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-china-cup1-2027",
+      "competition": "vct-china",
+      "name": "VCT China – Stage 1 Cup",
+      "circuit": "Wu-chan",
+      "country": "Čína",
+      "trackTimeZone": "Asia/Shanghai",
+      "start": "2027-04-29",
+      "end": "2027-05-23",
+      "tentative": true,
+      "notes": "12 týmů · top 3 na Masters València · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-emea-cup1-2027",
+      "competition": "vct-emea",
+      "name": "VCT EMEA – Stage 1 Cup",
+      "circuit": "Berlín → Varšava",
+      "country": "Německo / Polsko",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-04-29",
+      "end": "2027-05-23",
+      "tentative": true,
+      "notes": "12 týmů, double elimination · finále ve Varšavě · top 3 na Masters València · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-pacific-cup1-2027",
+      "competition": "vct-pacific",
+      "name": "VCT Pacific – Stage 1 Cup",
+      "circuit": "Manila",
+      "country": "Filipíny",
+      "trackTimeZone": "Asia/Manila",
+      "start": "2027-05-06",
+      "end": "2027-05-23",
+      "tentative": false,
+      "notes": "12 týmů · top 3 na Masters València · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-masters-valencia-2027",
+      "competition": "vct-intl",
+      "name": "Masters València",
+      "circuit": "València",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-06-05",
+      "end": "2027-06-20",
+      "tentative": false,
+      "notes": "2. Masters sezóny · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-americas-cup2-2027",
+      "competition": "vct-americas",
+      "name": "VCT Americas – Stage 2 Cup",
+      "circuit": "Los Angeles → Rio de Janeiro",
+      "country": "USA / Brazílie",
+      "trackTimeZone": "America/Los_Angeles",
+      "start": "2027-08-05",
+      "end": "2027-08-29",
+      "tentative": true,
+      "notes": "12 týmů · finálový víkend v Riu · top 2 na Champions Austin · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-china-cup2-2027",
+      "competition": "vct-china",
+      "name": "VCT China – Stage 2 Cup",
+      "circuit": "Šanghaj",
+      "country": "Čína",
+      "trackTimeZone": "Asia/Shanghai",
+      "start": "2027-08-05",
+      "end": "2027-08-29",
+      "tentative": true,
+      "notes": "12 týmů · top 2 na Champions Austin · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-emea-cup2-2027",
+      "competition": "vct-emea",
+      "name": "VCT EMEA – Stage 2 Cup",
+      "circuit": "Berlín → Istanbul",
+      "country": "Německo / Turecko",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-08-05",
+      "end": "2027-08-29",
+      "tentative": true,
+      "notes": "12 týmů, double elimination · finále v Istanbulu · top 2 na Champions Austin · Riot zatím zveřejnil jen společné okno pro všechny regiony – přesné dny k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-pacific-cup2-2027",
+      "competition": "vct-pacific",
+      "name": "VCT Pacific – Stage 2 Cup",
+      "circuit": "Tokio",
+      "country": "Japonsko",
+      "trackTimeZone": "Asia/Tokyo",
+      "start": "2027-08-12",
+      "end": "2027-08-29",
+      "tentative": false,
+      "notes": "12 týmů · top 2 na Champions Austin · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
+    },
+    {
+      "id": "vct-champions-austin-2027",
+      "competition": "vct-intl",
+      "name": "Champions Austin",
+      "circuit": "Austin (Texas)",
+      "country": "USA",
+      "trackTimeZone": "America/Chicago",
+      "start": "2027-09-16",
+      "end": "2027-10-10",
+      "tentative": false,
+      "notes": "Mistrovství světa · zápasy a časy k upřesnění",
+      "url": "https://valorantesports.com",
+      "sessions": []
     }
   ]
 }

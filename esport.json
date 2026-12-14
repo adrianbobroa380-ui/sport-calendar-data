@@ -18,6 +18,27 @@
   ],
   "events": [
     {
+      "id": "test-odber",
+      "competition": "vct-emea",
+      "name": "✅ TEST ODBĚRU – funguje to!",
+      "circuit": "GitHub",
+      "country": "",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "tentative": false,
+      "notes": "Zkušební akce, za chvíli ji smažu.",
+      "url": "",
+      "sessions": [
+        {
+          "name": "Test",
+          "start": "2026-12-15T19:00:00Z",
+          "durationMinutes": 30,
+          "main": true
+        }
+      ]
+    },
+    {
       "competition": "vct-emea",
       "circuit": "Riot Games Arena",
       "country": "Německo (Berlín)",

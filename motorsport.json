@@ -68,13 +68,13 @@
     {
       "id": "dakar-2027",
       "name": "Rallye Dakar 2027",
-      "circuit": "Loulé → Marrákeš",
+      "circuit": "Portimão → Marrákeš",
       "country": "Portugalsko / Maroko",
       "trackTimeZone": "Africa/Casablanca",
       "start": "2027-01-09",
       "end": "2027-01-23",
       "tentative": false,
-      "notes": "Prolog + 12 etap · termín ještě schvaluje FIA",
+      "notes": "Prolog 9.1. + 12 etap · start přesunut z Loulé do Portimãu · cíl 23.1. v Marrákeši",
       "url": "https://www.dakar.com/en",
       "sessions": [],
       "competition": "dakar"
@@ -88,9 +88,16 @@
       "start": "2027-01-21",
       "end": "2027-01-24",
       "tentative": false,
-      "notes": "Asfalt, sníh a led",
+      "notes": "Asfalt, sníh a led · Power Stage = RZ18 La Bollène-Vésubie / Moulinet (Col de Turini)",
       "url": "https://www.wrc.com/en/calendar",
-      "sessions": [],
+      "sessions": [
+        {
+          "name": "Power Stage",
+          "start": "2027-01-24T12:15:00Z",
+          "durationMinutes": 30,
+          "main": true
+        }
+      ],
       "competition": "wrc"
     },
     {
@@ -102,9 +109,16 @@
       "start": "2027-01-30",
       "end": "2027-01-31",
       "tentative": false,
-      "notes": "65. ročník · start v sobotu",
+      "notes": "65. ročník · start v sobotu 13:40 místního času (podle TV programu NBC, oficiální čas startu ještě potvrdit)",
       "url": "https://www.imsa.com",
-      "sessions": [],
+      "sessions": [
+        {
+          "name": "Závod",
+          "start": "2027-01-30T18:40:00Z",
+          "durationMinutes": 1440,
+          "main": true
+        }
+      ],
       "competition": "endurance"
     },
     {

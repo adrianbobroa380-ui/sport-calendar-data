@@ -57,7 +57,7 @@
       "start": "2026-12-17",
       "end": "2026-12-20",
       "tentative": false,
-      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "notes": "Světový pohár (Toyota U.S. Grand Prix) · finále lyžařů v neděli 20.12. · čas finále zatím neznámý",
       "url": "https://www.fis-ski.com/freeski-park-and-pipe",
       "sessions": []
     },
@@ -92,9 +92,16 @@
       "start": "2026-12-19",
       "end": "2026-12-19",
       "tentative": false,
-      "notes": "Světový pohár · finálové jízdy mužů · vánoční dvojzávod · čas zatím neznámý",
+      "notes": "Světový pohár · finálové jízdy (muži i ženy) 10:15–11:45 · vánoční dvojzávod",
       "url": "https://www.fis-ski.com/freestyle",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Finálové jízdy",
+          "start": "2026-12-19T09:15:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
     },
     {
       "id": "ski-2627-alp-altabadia-gs",
@@ -132,9 +139,16 @@
       "start": "2026-12-20",
       "end": "2026-12-20",
       "tentative": false,
-      "notes": "Světový pohár · finálové jízdy mužů · vánoční dvojzávod · čas zatím neznámý",
+      "notes": "Světový pohár · finálové jízdy (muži i ženy) 11:00–12:30 · vánoční dvojzávod",
       "url": "https://www.fis-ski.com/freestyle",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Finálové jízdy",
+          "start": "2026-12-20T10:00:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
     },
     {
       "id": "ski-2627-alp-madonna-sl",

@@ -65,9 +65,26 @@
       "start": "2027-01-11",
       "end": "2027-01-31",
       "tentative": false,
-      "notes": "12 týmů, triple elimination · top 3 na Masters Seoul · zápasy a časy k upřesnění",
+      "notes": "12 týmů, triple elimination · top 3 na Masters Seoul · každý hrací den začíná v 11:00 našeho času · volno 18., 22., 25. a 26.1.",
       "url": "https://valorantesports.com",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Finále middle bracketu",
+          "start": "2027-01-29T10:00:00Z",
+          "durationMinutes": 240
+        },
+        {
+          "name": "Finále lower bracketu",
+          "start": "2027-01-30T10:00:00Z",
+          "durationMinutes": 240
+        },
+        {
+          "name": "Grand Final",
+          "start": "2027-01-31T10:00:00Z",
+          "durationMinutes": 300,
+          "main": true
+        }
+      ]
     },
     {
       "id": "vct-china-kickoff-2027",

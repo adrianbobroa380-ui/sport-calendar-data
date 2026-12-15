@@ -1,0 +1,1519 @@
+{
+  "version": 2,
+  "sports": [
+    {
+      "id": "fotbal",
+      "name": "Fotbal",
+      "icon": "⚽",
+      "color": "#16A34A"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "fb-cesko",
+      "sportId": "fotbal",
+      "name": "Česko",
+      "color": "#11457E"
+    },
+    {
+      "id": "fb-mancity",
+      "sportId": "fotbal",
+      "name": "Manchester City",
+      "color": "#6CABDD"
+    },
+    {
+      "id": "fb-slavia",
+      "sportId": "fotbal",
+      "name": "Slavia Praha",
+      "color": "#E30613"
+    },
+    {
+      "id": "fb-plzen",
+      "sportId": "fotbal",
+      "name": "Viktoria Plzeň",
+      "color": "#F97316"
+    },
+    {
+      "id": "fb-dortmund",
+      "sportId": "fotbal",
+      "name": "Borussia Dortmund",
+      "color": "#FDE100"
+    },
+    {
+      "id": "fb-barcelona",
+      "sportId": "fotbal",
+      "name": "FC Barcelona",
+      "color": "#A50044"
+    },
+    {
+      "id": "fb-monaco",
+      "sportId": "fotbal",
+      "name": "AS Monaco",
+      "color": "#9CA3AF"
+    },
+    {
+      "id": "fb-napoli",
+      "sportId": "fotbal",
+      "name": "SSC Neapol",
+      "color": "#14B8A6"
+    }
+  ],
+  "events": [
+    {
+      "id": "fb-2627-mci-carabao-qf",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Bradford City",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "tentative": false,
+      "notes": "Carabao Cup · čtvrtfinále",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-15T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-asm-uecl-md6",
+      "competition": "fb-monaco",
+      "name": "Monaco – Lincoln Red Imps",
+      "circuit": "Stade Louis II",
+      "country": "Monako",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "tentative": false,
+      "notes": "Konferenční liga · 6. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefaconferenceleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-17T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-hull-city-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Hull City",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "tentative": false,
+      "notes": "Premier League · 16. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-19T15:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-bvb-bundesliga-rb-lipsko-a",
+      "competition": "fb-dortmund",
+      "name": "RB Lipsko – Borussia Dortmund",
+      "circuit": "Lipsko",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "tentative": false,
+      "notes": "Bundesliga · 14. kolo · soupeř z top 5 minulé sezóny",
+      "url": "https://www.bvb.de",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-19T17:30:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-newcastle-a",
+      "competition": "fb-mancity",
+      "name": "Newcastle – Manchester City",
+      "circuit": "Newcastle",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "tentative": false,
+      "notes": "Premier League · 17. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-26T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-everton-a",
+      "competition": "fb-mancity",
+      "name": "Everton – Manchester City",
+      "circuit": "Liverpool",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2026-12-29",
+      "end": "2026-12-29",
+      "tentative": false,
+      "notes": "Premier League · 18. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2026-12-29T20:15:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-tottenham-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Tottenham",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "tentative": false,
+      "notes": "Premier League · 19. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-03T16:30:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-leeds-a",
+      "competition": "fb-mancity",
+      "name": "Leeds – Manchester City",
+      "circuit": "Leeds",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "tentative": false,
+      "notes": "Premier League · 20. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-06T20:15:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-facup-r3",
+      "competition": "fb-mancity",
+      "name": "Exeter City – Manchester City",
+      "circuit": "Exeter",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "tentative": false,
+      "notes": "FA Cup · 3. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-09T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-nottingham-forest-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Nottingham Forest",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "tentative": false,
+      "notes": "Premier League · 21. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-16T15:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-bvb-ucl-md7",
+      "competition": "fb-dortmund",
+      "name": "Aston Villa – Borussia Dortmund",
+      "circuit": "Birmingham",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "tentative": false,
+      "notes": "Liga mistrů · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-19T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-sla-ucl-md7",
+      "competition": "fb-slavia",
+      "name": "FC Porto – Slavia Praha",
+      "circuit": "Porto",
+      "country": "Portugalsko",
+      "trackTimeZone": "Europe/Lisbon",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "tentative": false,
+      "notes": "Liga mistrů · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-19T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-nap-ucl-md7",
+      "competition": "fb-napoli",
+      "name": "Sabah – Neapol",
+      "circuit": "Baku",
+      "country": "Ázerbájdžán",
+      "trackTimeZone": "Asia/Baku",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "tentative": false,
+      "notes": "Liga mistrů · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-20T17:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-bar-ucl-md7",
+      "competition": "fb-barcelona",
+      "name": "Sporting CP – Barcelona",
+      "circuit": "Lisabon",
+      "country": "Portugalsko",
+      "trackTimeZone": "Europe/Lisbon",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "tentative": false,
+      "notes": "Liga mistrů · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-20T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-ucl-md7",
+      "competition": "fb-mancity",
+      "name": "Lens – Manchester City",
+      "circuit": "Lens",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "tentative": false,
+      "notes": "Liga mistrů · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-20T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-plz-uel-md7",
+      "competition": "fb-plzen",
+      "name": "Real Sociedad – Viktoria Plzeň",
+      "circuit": "San Sebastián",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "tentative": false,
+      "notes": "Evropská liga · 7. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefaeuropaleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-21T17:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-brighton-a",
+      "competition": "fb-mancity",
+      "name": "Brighton – Manchester City",
+      "circuit": "Brighton",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "tentative": false,
+      "notes": "Premier League · 22. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-23T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-nap-serie-a-como-a",
+      "competition": "fb-napoli",
+      "name": "Como – Neapol",
+      "circuit": "Como",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "tentative": true,
+      "notes": "Serie A · 21. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://sscnapoli.it",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-ucl-md8",
+      "competition": "fb-barcelona",
+      "name": "Barcelona – Como",
+      "circuit": "Spotify Camp Nou",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Liga mistrů · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-27T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-bvb-ucl-md8",
+      "competition": "fb-dortmund",
+      "name": "Borussia Dortmund – AEK Atény",
+      "circuit": "Signal Iduna Park",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Liga mistrů · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-27T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-ucl-md8",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Sporting CP",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Liga mistrů · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-27T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-nap-ucl-md8",
+      "competition": "fb-napoli",
+      "name": "Neapol – Viking FK",
+      "circuit": "Stadio Diego Armando Maradona",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Liga mistrů · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-27T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-sla-ucl-md8",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – Aston Villa",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Liga mistrů · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefachampionsleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-27T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-plz-uel-md8",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Jagiellonia Białystok",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "tentative": false,
+      "notes": "Evropská liga · 8. kolo ligové fáze",
+      "url": "https://www.uefa.com/uefaeuropaleague/",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-28T20:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-asm-ligue-1-psg-h",
+      "competition": "fb-monaco",
+      "name": "Monaco – PSG",
+      "circuit": "Stade Louis II",
+      "country": "Monako",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "tentative": true,
+      "notes": "Ligue 1 · 18. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.asmonaco.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bvb-bundesliga-hoffenheim-h",
+      "competition": "fb-dortmund",
+      "name": "Borussia Dortmund – Hoffenheim",
+      "circuit": "Signal Iduna Park",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "tentative": true,
+      "notes": "Bundesliga · 19. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.bvb.de",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-hradec-kralove-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Hradec Králové",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "tentative": true,
+      "notes": "Chance Liga · 19. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-bohemians-1905-a",
+      "competition": "fb-slavia",
+      "name": "Bohemians 1905 – Slavia Praha",
+      "circuit": "Praha",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "tentative": true,
+      "notes": "Chance Liga · 19. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-arsenal-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Arsenal",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "tentative": false,
+      "notes": "Premier League · 23. kolo",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-31T16:30:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-nap-serie-a-inter-milan-h",
+      "competition": "fb-napoli",
+      "name": "Neapol – Inter Milán",
+      "circuit": "Stadio Diego Armando Maradona",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "tentative": true,
+      "notes": "Serie A · 22. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://sscnapoli.it",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-supercopa-sf",
+      "competition": "fb-barcelona",
+      "name": "Barcelona – Atlético Madrid",
+      "circuit": "Istanbul (Şükrü Saracoğlu)",
+      "country": "Turecko",
+      "trackTimeZone": "Europe/Istanbul",
+      "start": "2027-02-02",
+      "end": "2027-02-02",
+      "tentative": false,
+      "notes": "Supercopa de España · semifinále",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-02-02T19:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-bar-supercopa-f",
+      "competition": "fb-barcelona",
+      "name": "Barcelona – Real Madrid / Real Sociedad",
+      "circuit": "Istanbul (RAMS Park)",
+      "country": "Turecko",
+      "trackTimeZone": "Europe/Istanbul",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "tentative": true,
+      "notes": "Supercopa de España · finále · jen pokud Barça porazí Atlético; zůstane, jen když bude soupeřem Real Madrid",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-02-06T19:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-2627-mci-premier-league-fulham-a",
+      "competition": "fb-mancity",
+      "name": "Fulham – Manchester City",
+      "circuit": "Londýn",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "tentative": true,
+      "notes": "Premier League · 24. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-1-fc-slovacko-a",
+      "competition": "fb-plzen",
+      "name": "1. FC Slovácko – Viktoria Plzeň",
+      "circuit": "Uherské Hradiště",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "tentative": true,
+      "notes": "Chance Liga · 20. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-sparta-praha-h",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – Sparta Praha",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "tentative": true,
+      "notes": "Chance Liga · 20. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-la-liga-atletico-madrid-h",
+      "competition": "fb-barcelona",
+      "name": "Barcelona – Atlético Madrid",
+      "circuit": "Spotify Camp Nou",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "tentative": true,
+      "notes": "La Liga · 23. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-tottenham-a",
+      "competition": "fb-mancity",
+      "name": "Tottenham – Manchester City",
+      "circuit": "Londýn",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "tentative": true,
+      "notes": "Premier League · 25. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bvb-bundesliga-vfb-stuttgart-h",
+      "competition": "fb-dortmund",
+      "name": "Borussia Dortmund – VfB Stuttgart",
+      "circuit": "Signal Iduna Park",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "tentative": true,
+      "notes": "Bundesliga · 21. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.bvb.de",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-artis-brno-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Artis Brno",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "tentative": true,
+      "notes": "Chance Liga · 21. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-zbrojovka-brno-a",
+      "competition": "fb-slavia",
+      "name": "Zbrojovka Brno – Slavia Praha",
+      "circuit": "Brno",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "tentative": true,
+      "notes": "Chance Liga · 21. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-la-liga-villarreal-a",
+      "competition": "fb-barcelona",
+      "name": "Villarreal – Barcelona",
+      "circuit": "Villarreal",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "tentative": true,
+      "notes": "La Liga · 24. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-newcastle-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Newcastle",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "tentative": true,
+      "notes": "Premier League · 26. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-sigma-olomouc-a",
+      "competition": "fb-plzen",
+      "name": "Sigma Olomouc – Viktoria Plzeň",
+      "circuit": "Olomouc",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "tentative": true,
+      "notes": "Chance Liga · 22. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-fk-teplice-h",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – FK Teplice",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "tentative": true,
+      "notes": "Chance Liga · 22. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-hull-city-a",
+      "competition": "fb-mancity",
+      "name": "Hull City – Manchester City",
+      "circuit": "Hull",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "tentative": true,
+      "notes": "Premier League · 27. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-slavia-praha-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Slavia Praha",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "tentative": true,
+      "notes": "Chance Liga · 23. kolo · přesný den a čas výkopu se upřesní · souboj dvou sledovaných týmů (Plzeň × Slavia)",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-everton-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Everton",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "tentative": true,
+      "notes": "Premier League · 28. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-molcup-qf",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – Artis Brno",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "tentative": true,
+      "notes": "MOL Cup · čtvrtfinále · přesný den a čas výkopu se upřesní · úřední hrací den středa 3. 3.",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-asm-ligue-1-lyon-h",
+      "competition": "fb-monaco",
+      "name": "Monaco – Lyon",
+      "circuit": "Stade Louis II",
+      "country": "Monako",
+      "trackTimeZone": "Europe/Monaco",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "tentative": true,
+      "notes": "Ligue 1 · 23. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.asmonaco.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bvb-bundesliga-bayern-mnichov-h",
+      "competition": "fb-dortmund",
+      "name": "Borussia Dortmund – Bayern Mnichov",
+      "circuit": "Signal Iduna Park",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "tentative": true,
+      "notes": "Bundesliga · 25. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.bvb.de",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-mlada-boleslav-a",
+      "competition": "fb-plzen",
+      "name": "Mladá Boleslav – Viktoria Plzeň",
+      "circuit": "Mladá Boleslav",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "tentative": true,
+      "notes": "Chance Liga · 24. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-fc-zlin-h",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – FC Zlín",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "tentative": true,
+      "notes": "Chance Liga · 24. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-la-liga-real-betis-h",
+      "competition": "fb-barcelona",
+      "name": "Barcelona – Real Betis",
+      "circuit": "Spotify Camp Nou",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "tentative": true,
+      "notes": "La Liga · 27. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-asm-ligue-1-marseille-a",
+      "competition": "fb-monaco",
+      "name": "Marseille – Monaco",
+      "circuit": "Marseille",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": true,
+      "notes": "Ligue 1 · 24. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.asmonaco.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-coventry-a",
+      "competition": "fb-mancity",
+      "name": "Coventry – Manchester City",
+      "circuit": "Coventry",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": true,
+      "notes": "Premier League · 29. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-fk-jablonec-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – FK Jablonec",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": true,
+      "notes": "Chance Liga · 25. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-hradec-kralove-a",
+      "competition": "fb-slavia",
+      "name": "Hradec Králové – Slavia Praha",
+      "circuit": "Hradec Králové",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": true,
+      "notes": "Chance Liga · 25. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-manchester-united-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Manchester United",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": true,
+      "notes": "Premier League · 30. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-fk-pardubice-a",
+      "competition": "fb-plzen",
+      "name": "FK Pardubice – Viktoria Plzeň",
+      "circuit": "Pardubice",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": true,
+      "notes": "Chance Liga · 26. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-mlada-boleslav-a",
+      "competition": "fb-slavia",
+      "name": "Mladá Boleslav – Slavia Praha",
+      "circuit": "Mladá Boleslav",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": true,
+      "notes": "Chance Liga · 26. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-banik-ostrava-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Baník Ostrava",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "tentative": true,
+      "notes": "Chance Liga · 27. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-fk-jablonec-h",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – FK Jablonec",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "tentative": true,
+      "notes": "Chance Liga · 27. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-bournemouth-a",
+      "competition": "fb-mancity",
+      "name": "Bournemouth – Manchester City",
+      "circuit": "Bournemouth",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "tentative": true,
+      "notes": "Premier League · 31. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-sparta-praha-a",
+      "competition": "fb-plzen",
+      "name": "Sparta Praha – Viktoria Plzeň",
+      "circuit": "Praha",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "tentative": true,
+      "notes": "Chance Liga · 28. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-artis-brno-a",
+      "competition": "fb-slavia",
+      "name": "Artis Brno – Slavia Praha",
+      "circuit": "Brno",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "tentative": true,
+      "notes": "Chance Liga · 28. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-crystal-palace-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Crystal Palace",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "tentative": true,
+      "notes": "Premier League · 32. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-bohemians-1905-h",
+      "competition": "fb-plzen",
+      "name": "Viktoria Plzeň – Bohemians 1905",
+      "circuit": "Doosan Arena",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "tentative": true,
+      "notes": "Chance Liga · 29. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-sigma-olomouc-h",
+      "competition": "fb-slavia",
+      "name": "Slavia Praha – Sigma Olomouc",
+      "circuit": "Fortuna Arena (Eden)",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "tentative": true,
+      "notes": "Chance Liga · 29. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-nap-serie-a-ac-milan-a",
+      "competition": "fb-napoli",
+      "name": "AC Milán – Neapol",
+      "circuit": "Milán",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-04-18",
+      "end": "2027-04-18",
+      "tentative": true,
+      "notes": "Serie A · 32. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://sscnapoli.it",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-asm-ligue-1-lille-a",
+      "competition": "fb-monaco",
+      "name": "Lille – Monaco",
+      "circuit": "Lille",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "tentative": true,
+      "notes": "Ligue 1 · 29. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.asmonaco.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bvb-bundesliga-rb-lipsko-h",
+      "competition": "fb-dortmund",
+      "name": "Borussia Dortmund – RB Lipsko",
+      "circuit": "Signal Iduna Park",
+      "country": "Německo",
+      "trackTimeZone": "Europe/Berlin",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "tentative": true,
+      "notes": "Bundesliga · 31. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.bvb.de",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-chelsea-a",
+      "competition": "fb-mancity",
+      "name": "Chelsea – Manchester City",
+      "circuit": "Londýn",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "tentative": true,
+      "notes": "Premier League · 33. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-plz-chance-liga-slovan-liberec-a",
+      "competition": "fb-plzen",
+      "name": "Slovan Liberec – Viktoria Plzeň",
+      "circuit": "Liberec",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "tentative": true,
+      "notes": "Chance Liga · 30. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcviktoria.cz/zapas.asp?sezona=2027",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-sla-chance-liga-1-fc-slovacko-a",
+      "competition": "fb-slavia",
+      "name": "1. FC Slovácko – Slavia Praha",
+      "circuit": "Uherské Hradiště",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "tentative": true,
+      "notes": "Chance Liga · 30. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.slavia.cz/matches",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-brentford-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Brentford",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "tentative": true,
+      "notes": "Premier League · 34. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-nap-serie-a-as-rim-a",
+      "competition": "fb-napoli",
+      "name": "AS Řím – Neapol",
+      "circuit": "Řím",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-05-02",
+      "end": "2027-05-02",
+      "tentative": true,
+      "notes": "Serie A · 34. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://sscnapoli.it",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-asm-ligue-1-lens-a",
+      "competition": "fb-monaco",
+      "name": "Lens – Monaco",
+      "circuit": "Lens",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "tentative": true,
+      "notes": "Ligue 1 · 31. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.asmonaco.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-liverpool-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Liverpool",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "tentative": true,
+      "notes": "Premier League · 35. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-bar-la-liga-real-madrid-a",
+      "competition": "fb-barcelona",
+      "name": "Real Madrid – Barcelona",
+      "circuit": "Madrid",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "tentative": true,
+      "notes": "La Liga · 35. kolo · soupeř z top 5 minulé sezóny · přesný den a čas výkopu se upřesní",
+      "url": "https://www.fcbarcelona.com",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-ipswich-a",
+      "competition": "fb-mancity",
+      "name": "Ipswich – Manchester City",
+      "circuit": "Ipswich",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "tentative": true,
+      "notes": "Premier League · 36. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-aston-villa-h",
+      "competition": "fb-mancity",
+      "name": "Manchester City – Aston Villa",
+      "circuit": "Etihad Stadium",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-23",
+      "end": "2027-05-23",
+      "tentative": true,
+      "notes": "Premier League · 37. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-2627-mci-premier-league-sunderland-a",
+      "competition": "fb-mancity",
+      "name": "Sunderland – Manchester City",
+      "circuit": "Sunderland",
+      "country": "Anglie",
+      "trackTimeZone": "Europe/London",
+      "start": "2027-05-30",
+      "end": "2027-05-30",
+      "tentative": true,
+      "notes": "Premier League · 38. kolo · přesný den a čas výkopu se upřesní",
+      "url": "https://www.mancity.com/fixtures",
+      "sessions": []
+    },
+    {
+      "id": "fb-cz-euro28q-1",
+      "competition": "fb-cesko",
+      "name": "Česko – Španělsko / Francie",
+      "circuit": "stadion upřesní FAČR",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-09-24",
+      "end": "2027-09-24",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 1. zápas · soupeř = vítěz čtvrtfinále Ligy národů Španělsko × Francie (březen 2027)",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-09-24T18:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-cz-euro28q-2",
+      "competition": "fb-cesko",
+      "name": "Polsko – Česko",
+      "circuit": "místo upřesní",
+      "country": "Polsko",
+      "trackTimeZone": "Europe/Warsaw",
+      "start": "2027-09-27",
+      "end": "2027-09-27",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 2. zápas",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-09-27T18:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-cz-euro28q-3",
+      "competition": "fb-cesko",
+      "name": "Česko – Faerské ostrovy",
+      "circuit": "stadion upřesní FAČR",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-10-01",
+      "end": "2027-10-01",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 3. zápas",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-10-01T18:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-cz-euro28q-4",
+      "competition": "fb-cesko",
+      "name": "Španělsko / Francie – Česko",
+      "circuit": "místo upřesní",
+      "country": "Španělsko / Francie",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-10-04",
+      "end": "2027-10-04",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 4. zápas · soupeř = vítěz čtvrtfinále Ligy národů Španělsko × Francie (březen 2027)",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-10-04T18:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-cz-euro28q-5",
+      "competition": "fb-cesko",
+      "name": "Faerské ostrovy – Česko",
+      "circuit": "Tórshavn",
+      "country": "Faerské ostrovy",
+      "trackTimeZone": "Atlantic/Faroe",
+      "start": "2027-11-13",
+      "end": "2027-11-13",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 5. zápas",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-11-13T17:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "fb-cz-euro28q-6",
+      "competition": "fb-cesko",
+      "name": "Česko – Polsko",
+      "circuit": "stadion upřesní FAČR",
+      "country": "Česko",
+      "trackTimeZone": "Europe/Prague",
+      "start": "2027-11-16",
+      "end": "2027-11-16",
+      "tentative": false,
+      "notes": "Kvalifikace EURO 2028 · skupina A · 6. zápas",
+      "url": "https://www.fotbal.cz/repre",
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-11-16T19:45:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
+    }
+  ]
+}

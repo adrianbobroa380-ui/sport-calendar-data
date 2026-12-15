@@ -1,0 +1,1049 @@
+{
+  "version": 2,
+  "sports": [
+    {
+      "id": "lyzovani",
+      "name": "Lyžování",
+      "icon": "⛷️",
+      "color": "#38BDF8"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "ski-alpine",
+      "sportId": "lyzovani",
+      "name": "Alpské lyžování",
+      "color": "#2563EB"
+    },
+    {
+      "id": "ski-skicross",
+      "sportId": "lyzovani",
+      "name": "Skikros",
+      "color": "#EF4444"
+    },
+    {
+      "id": "ski-moguls",
+      "sportId": "lyzovani",
+      "name": "Boule",
+      "color": "#10B981"
+    },
+    {
+      "id": "ski-freeski",
+      "sportId": "lyzovani",
+      "name": "Freeski",
+      "color": "#F59E0B"
+    },
+    {
+      "id": "ski-xgames",
+      "sportId": "lyzovani",
+      "name": "X Games",
+      "color": "#A855F7"
+    },
+    {
+      "id": "ski-freeride",
+      "sportId": "lyzovani",
+      "name": "Freeride",
+      "color": "#0EA5E9"
+    }
+  ],
+  "events": [
+    {
+      "id": "ski-2627-fk-copper-hp",
+      "competition": "ski-freeski",
+      "name": "U-rampa – Copper Mountain",
+      "circuit": "Copper Mountain",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-valgardena-dh",
+      "competition": "ski-alpine",
+      "name": "Sjezd – Val Gardena (Saslong)",
+      "circuit": "Val Gardena",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "tentative": false,
+      "notes": "Světový pohár · klasika",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2026-12-19T11:00:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-sx-innichen-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Innichen / San Candido",
+      "circuit": "Innichen / San Candido",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · vánoční dvojzávod · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-altabadia-gs",
+      "competition": "ski-alpine",
+      "name": "Obří slalom – Alta Badia (Gran Risa)",
+      "circuit": "Alta Badia",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "tentative": false,
+      "notes": "Světový pohár · klasika",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2026-12-20T09:30:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2026-12-20T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-sx-innichen-2",
+      "competition": "ski-skicross",
+      "name": "Skikros – Innichen / San Candido",
+      "circuit": "Innichen / San Candido",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · vánoční dvojzávod · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-madonna-sl",
+      "competition": "ski-alpine",
+      "name": "Noční slalom – Madonna di Campiglio (3Tre)",
+      "circuit": "Madonna di Campiglio",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "tentative": false,
+      "notes": "Světový pohár · klasika pod světly",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2026-12-23T16:45:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2026-12-23T20:00:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-alp-bormio-dh",
+      "competition": "ski-alpine",
+      "name": "Sjezd – Bormio (Stelvio)",
+      "circuit": "Bormio",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "tentative": false,
+      "notes": "Světový pohár · klasika",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2026-12-28T10:30:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-fk-kreischberg-ba",
+      "competition": "ski-freeski",
+      "name": "Big air – Kreischberg",
+      "circuit": "Kreischberg",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-adelboden-gs",
+      "competition": "ski-alpine",
+      "name": "Obří slalom – Adelboden (Chuenisbärgli)",
+      "circuit": "Adelboden",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "tentative": false,
+      "notes": "Světový pohár · klasika",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-01-09T09:30:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-01-09T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-fk-laax-ss",
+      "competition": "ski-freeski",
+      "name": "Slopestyle – Laax",
+      "circuit": "Laax",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-01-13",
+      "end": "2027-01-16",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-mo-valstcome",
+      "competition": "ski-moguls",
+      "name": "Boule + paralelní boule – Val Saint-Côme",
+      "circuit": "Val Saint-Côme",
+      "country": "Kanada",
+      "trackTimeZone": "America/Toronto",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů · přesné dny a časy se upřesní",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-wengen-dh",
+      "competition": "ski-alpine",
+      "name": "Sjezd – Wengen (Lauberhorn)",
+      "circuit": "Wengen",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "tentative": false,
+      "notes": "Světový pohár · klasika, nejdelší sjezd sezóny",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-01-16T11:30:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-fwt-baqueira",
+      "competition": "ski-freeride",
+      "name": "FWT Baqueira Beret Pro",
+      "circuit": "Baqueira Beret",
+      "country": "Španělsko",
+      "trackTimeZone": "Europe/Madrid",
+      "start": "2027-01-16",
+      "end": "2027-01-21",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-sx-reiteralm-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Reiteralm",
+      "circuit": "Reiteralm",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · rakouská klasika · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-fk-tignes-ba",
+      "competition": "ski-freeski",
+      "name": "Big air – Tignes",
+      "circuit": "Tignes",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-01-20",
+      "end": "2027-01-22",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-mo-waterville",
+      "competition": "ski-moguls",
+      "name": "Boule + paralelní boule – Waterville Valley",
+      "circuit": "Waterville Valley",
+      "country": "USA",
+      "trackTimeZone": "America/New_York",
+      "start": "2027-01-21",
+      "end": "2027-01-23",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů · přesné dny a časy se upřesní",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-sx-valdifassa-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Val di Fassa",
+      "circuit": "Val di Fassa",
+      "country": "Itálie",
+      "trackTimeZone": "Europe/Rome",
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-kitzbuehel-dh",
+      "competition": "ski-alpine",
+      "name": "Sjezd – Kitzbühel (Streif)",
+      "circuit": "Kitzbühel",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "tentative": false,
+      "notes": "Světový pohár · Hahnenkamm, nejslavnější sjezd světa",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-01-23T10:30:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-alp-kitzbuehel-sl",
+      "competition": "ski-alpine",
+      "name": "Slalom – Kitzbühel (Ganslern)",
+      "circuit": "Kitzbühel",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "tentative": false,
+      "notes": "Světový pohár · klasika",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-01-24T09:30:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-01-24T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-fwt-valthorens",
+      "competition": "ski-freeride",
+      "name": "FWT Val Thorens Pro",
+      "circuit": "Val Thorens",
+      "country": "Francie",
+      "trackTimeZone": "Europe/Paris",
+      "start": "2027-01-25",
+      "end": "2027-01-30",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-schladming-sl",
+      "competition": "ski-alpine",
+      "name": "Noční slalom – Schladming (Nightrace)",
+      "circuit": "Schladming",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "tentative": false,
+      "notes": "Světový pohár · klasika pod světly",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-01-27T16:45:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-01-27T19:45:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-mo-deervalley",
+      "competition": "ski-moguls",
+      "name": "Boule + paralelní boule – Deer Valley",
+      "circuit": "Deer Valley",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2027-01-28",
+      "end": "2027-01-30",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů · přesné dny a časy se upřesní",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-xg-aspen",
+      "competition": "ski-xgames",
+      "name": "X Games Aspen",
+      "circuit": "Aspen (Buttermilk)",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "tentative": false,
+      "notes": "X Games League · mužská lyžařská finále (superpipe, slopestyle, big air…) · rozpis disciplín se teprve oznámí",
+      "url": "https://www.xgames.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-sx-veysonnaz-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Veysonnaz",
+      "circuit": "Veysonnaz",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · 4 Vallées · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-sx-veysonnaz-2",
+      "competition": "ski-skicross",
+      "name": "Skikros – Veysonnaz",
+      "circuit": "Veysonnaz",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · 4 Vallées · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-alp-ms-sg",
+      "competition": "ski-alpine",
+      "name": "MS: super-G mužů",
+      "circuit": "Crans-Montana",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "tentative": false,
+      "notes": "MS Crans-Montana 2027 · trať Nationale",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-02-05T10:15:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-sx-jahorina-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Jahorina (Sarajevo)",
+      "circuit": "Jahorina (Sarajevo)",
+      "country": "Bosna a Hercegovina",
+      "trackTimeZone": "Europe/Sarajevo",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · olympijské hory 1984 · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-alp-ms-dh",
+      "competition": "ski-alpine",
+      "name": "MS: sjezd mužů",
+      "circuit": "Crans-Montana",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "tentative": false,
+      "notes": "MS Crans-Montana 2027 · trať Nationale",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-02-07T10:15:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-alp-ms-tc",
+      "competition": "ski-alpine",
+      "name": "MS: týmová kombinace mužů",
+      "circuit": "Crans-Montana",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "tentative": false,
+      "notes": "MS Crans-Montana 2027 · sjezd + slalom ve dvojicích",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Sjezd",
+          "start": "2027-02-10T09:00:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "Slalom",
+          "start": "2027-02-10T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-alp-ms-gs",
+      "competition": "ski-alpine",
+      "name": "MS: obří slalom mužů",
+      "circuit": "Crans-Montana",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "tentative": false,
+      "notes": "MS Crans-Montana 2027",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-02-12T09:00:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-02-12T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-alp-ms-sl",
+      "competition": "ski-alpine",
+      "name": "MS: slalom mužů",
+      "circuit": "Crans-Montana",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "tentative": true,
+      "notes": "MS Crans-Montana 2027 · poslední den MS, den a časy ověř",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-02-14T09:00:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-02-14T12:30:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-fk-calgary-hp",
+      "competition": "ski-freeski",
+      "name": "U-rampa – Calgary",
+      "circuit": "Calgary",
+      "country": "Kanada",
+      "trackTimeZone": "America/Edmonton",
+      "start": "2027-02-17",
+      "end": "2027-02-20",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-xg-calgary",
+      "competition": "ski-xgames",
+      "name": "X Games Calgary",
+      "circuit": "Calgary (Canada Olympic Park)",
+      "country": "Kanada",
+      "trackTimeZone": "America/Edmonton",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "tentative": false,
+      "notes": "X Games League · mužská lyžařská finále (superpipe, slopestyle, big air…) · rozpis disciplín se teprve oznámí",
+      "url": "https://www.xgames.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-fwt-georgia",
+      "competition": "ski-freeride",
+      "name": "FWT Georgia Pro",
+      "circuit": "Mestia",
+      "country": "Gruzie",
+      "trackTimeZone": "Asia/Tbilisi",
+      "start": "2027-02-20",
+      "end": "2027-02-26",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-fk-aspen-hp",
+      "competition": "ski-freeski",
+      "name": "U-rampa – Aspen",
+      "circuit": "Aspen",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2027-02-24",
+      "end": "2027-02-27",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-fk-aspen-ss",
+      "competition": "ski-freeski",
+      "name": "Slopestyle – Aspen",
+      "circuit": "Aspen",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2027-02-24",
+      "end": "2027-02-27",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-mo-almaty",
+      "competition": "ski-moguls",
+      "name": "Boule + paralelní boule – Almaty",
+      "circuit": "Almaty",
+      "country": "Kazachstán",
+      "trackTimeZone": "Asia/Almaty",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů · přesné dny a časy se upřesní",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-fwt-fieberbrunn",
+      "competition": "ski-freeride",
+      "name": "FWT Fieberbrunn Pro",
+      "circuit": "Fieberbrunn",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-03",
+      "end": "2027-03-09",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna · po této zastávce je cut – do finále jde top 60 %",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-mo-shahdag",
+      "competition": "ski-moguls",
+      "name": "Boule + paralelní boule – Shahdag",
+      "circuit": "Shahdag",
+      "country": "Ázerbájdžán",
+      "trackTimeZone": "Asia/Baku",
+      "start": "2027-03-05",
+      "end": "2027-03-07",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů · přesné dny a časy se upřesní · finále sezóny",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-sx-gallivare-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Gällivare",
+      "circuit": "Gällivare",
+      "country": "Švédsko",
+      "trackTimeZone": "Europe/Stockholm",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · za polárním kruhem · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-fk-ms-hp",
+      "competition": "ski-freeski",
+      "name": "MS: U-rampa mužů",
+      "circuit": "Kühtai",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · finále (program od 9:30), čas mužů ověř",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-fk-ms-ba",
+      "competition": "ski-freeski",
+      "name": "MS: big air mužů",
+      "circuit": "Tschagguns (Nordic Center)",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · finále, čas mužů ověř",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-mo-ms",
+      "competition": "ski-moguls",
+      "name": "MS: boule mužů",
+      "circuit": "Montafon (Golm)",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · finále, čas mužů ověř",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-sx-ms",
+      "competition": "ski-skicross",
+      "name": "MS: skikros mužů",
+      "circuit": "Montafon (Grasjoch)",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · vyřazovací jízdy od 11:30 (trénink), finále odpoledne · přesný čas finále ověř",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-dm-ms",
+      "competition": "ski-moguls",
+      "name": "MS: paralelní boule mužů",
+      "circuit": "Montafon (Golm)",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-15",
+      "end": "2027-03-15",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · vyřazovací jízdy, finále mužů 15:35",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": [
+        {
+          "name": "Vyřazovací jízdy",
+          "start": "2027-03-15T13:42:00Z",
+          "durationMinutes": 55
+        },
+        {
+          "name": "Finále",
+          "start": "2027-03-15T14:35:00Z",
+          "durationMinutes": 10,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-fwt-snowbird",
+      "competition": "ski-freeride",
+      "name": "FWT Finals 1 – Snowbird",
+      "circuit": "Snowbird",
+      "country": "USA",
+      "trackTimeZone": "America/Denver",
+      "start": "2027-03-16",
+      "end": "2027-03-22",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna · finále 1",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-fk-ms-ss",
+      "competition": "ski-freeski",
+      "name": "MS: slopestyle mužů",
+      "circuit": "Montafon (Valisera)",
+      "country": "Rakousko",
+      "trackTimeZone": "Europe/Vienna",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": false,
+      "notes": "MS Montafon 2027 · finále mužů",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": [
+        {
+          "name": "1. finálová jízda",
+          "start": "2027-03-20T11:30:00Z",
+          "durationMinutes": 35
+        },
+        {
+          "name": "2. finálová jízda",
+          "start": "2027-03-20T12:10:00Z",
+          "durationMinutes": 35,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-alp-sunvalley-dh",
+      "competition": "ski-alpine",
+      "name": "Finále SP: sjezd – Sun Valley",
+      "circuit": "Sun Valley",
+      "country": "USA",
+      "trackTimeZone": "America/Boise",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": false,
+      "notes": "Finále Světového poháru",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-03-20T17:00:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-sx-craigleith-1",
+      "competition": "ski-skicross",
+      "name": "Skikros – Craigleith",
+      "circuit": "Craigleith",
+      "country": "Kanada",
+      "trackTimeZone": "America/Toronto",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · finále sezóny · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-sunvalley-sg",
+      "competition": "ski-alpine",
+      "name": "Finále SP: super-G – Sun Valley",
+      "circuit": "Sun Valley",
+      "country": "USA",
+      "trackTimeZone": "America/Boise",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "tentative": false,
+      "notes": "Finále Světového poháru",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "Start",
+          "start": "2027-03-21T18:30:00Z",
+          "durationMinutes": 90,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-sx-craigleith-2",
+      "competition": "ski-skicross",
+      "name": "Skikros – Craigleith",
+      "circuit": "Craigleith",
+      "country": "Kanada",
+      "trackTimeZone": "America/Toronto",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "tentative": false,
+      "notes": "Světový pohár · finálové jízdy mužů · finále sezóny – rozhodne o glóbu · čas zatím neznámý",
+      "url": "https://www.fis-ski.com/freestyle",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-alp-sunvalley-gs",
+      "competition": "ski-alpine",
+      "name": "Finále SP: obří slalom – Sun Valley",
+      "circuit": "Sun Valley",
+      "country": "USA",
+      "trackTimeZone": "America/Boise",
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "tentative": false,
+      "notes": "Finále Světového poháru",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-03-24T15:30:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-03-24T18:00:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2627-alp-sunvalley-sl",
+      "competition": "ski-alpine",
+      "name": "Finále SP: slalom – Sun Valley",
+      "circuit": "Sun Valley",
+      "country": "USA",
+      "trackTimeZone": "America/Boise",
+      "start": "2027-03-25",
+      "end": "2027-03-25",
+      "tentative": false,
+      "notes": "Finále Světového poháru",
+      "url": "https://www.fis-ski.com/alpine-skiing",
+      "sessions": [
+        {
+          "name": "1. kolo",
+          "start": "2027-03-25T16:00:00Z",
+          "durationMinutes": 75
+        },
+        {
+          "name": "2. kolo",
+          "start": "2027-03-25T19:00:00Z",
+          "durationMinutes": 75,
+          "main": true
+        }
+      ]
+    },
+    {
+      "id": "ski-2027-fwt-verbier",
+      "competition": "ski-freeride",
+      "name": "FWT Finals 2 – Xtreme Verbier",
+      "circuit": "Verbier (Bec des Rosses)",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-03-27",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "Freeride World Tour · lyže muži · závodní den se vybírá podle počasí uvnitř okna · finále 2, korunovace mistrů světa",
+      "url": "https://www.freerideworldtour.com",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-fk-silvaplana-hp",
+      "competition": "ski-freeski",
+      "name": "U-rampa – Silvaplana (finále SP)",
+      "circuit": "Silvaplana (Corvatsch)",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-03-31",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · finále sezóny · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2627-fk-silvaplana-ss",
+      "competition": "ski-freeski",
+      "name": "Slopestyle – Silvaplana (finále SP)",
+      "circuit": "Silvaplana (Corvatsch)",
+      "country": "Švýcarsko",
+      "trackTimeZone": "Europe/Zurich",
+      "start": "2027-03-31",
+      "end": "2027-04-04",
+      "tentative": false,
+      "notes": "Světový pohár · finále mužů v rámci akce · finále sezóny · den a čas finále se upřesní",
+      "url": "https://www.fis-ski.com/freeski-park-and-pipe",
+      "sessions": []
+    },
+    {
+      "id": "ski-2027-xg-ruka",
+      "competition": "ski-xgames",
+      "name": "X Games Ruka (finále ligy)",
+      "circuit": "Ruka",
+      "country": "Finsko",
+      "trackTimeZone": "Europe/Helsinki",
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "tentative": false,
+      "notes": "X Games League · mužská lyžařská finále (superpipe, slopestyle, big air…) · rozpis disciplín se teprve oznámí",
+      "url": "https://www.xgames.com",
+      "sessions": []
+    }
+  ]
+}

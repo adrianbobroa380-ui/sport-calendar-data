@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "runs": [
+    {
+      "task": "Ruční nahrání (chat)",
+      "finishedAt": "2026-12-16T20:45:00Z",
+      "ok": true,
+      "changed": true,
+      "summary": "Nahrány změny z kontroly 16. 12., které úloha nemohla nahrát sama: semifinále Carabao Cupu, finále Copper Mountain, slalom MS 14. 2."
+    }
+  ]
+}

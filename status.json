@@ -2,6 +2,13 @@
   "version": 1,
   "runs": [
     {
+      "task": "Kontrola dat (po + pá)",
+      "finishedAt": "2026-12-16T20:46:55Z",
+      "ok": true,
+      "changed": false,
+      "summary": "Beze změn – ověřeny časy F1 2027, Carabao Cup (los semifinále 17. 12.), Como – Neapol, Monaco – PSG, Zlín – Plzeň, Dakar"
+    },
+    {
       "task": "Ruční nahrání (chat)",
       "finishedAt": "2026-12-16T20:45:00Z",
       "ok": true,

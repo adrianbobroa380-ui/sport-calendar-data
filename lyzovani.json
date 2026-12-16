@@ -61,7 +61,7 @@
       "url": "https://www.fis-ski.com/freeski-park-and-pipe",
       "sessions": [
         {
-          "name": "Finálové jízdy",
+          "name": "Finále",
           "start": "2026-12-20T19:00:00Z",
           "durationMinutes": 120,
           "main": true
@@ -103,7 +103,7 @@
       "url": "https://www.fis-ski.com/freestyle",
       "sessions": [
         {
-          "name": "Finálové jízdy",
+          "name": "Finále",
           "start": "2026-12-19T09:15:00Z",
           "durationMinutes": 90,
           "main": true
@@ -150,7 +150,7 @@
       "url": "https://www.fis-ski.com/freestyle",
       "sessions": [
         {
-          "name": "Finálové jízdy",
+          "name": "Finále",
           "start": "2026-12-20T10:00:00Z",
           "durationMinutes": 90,
           "main": true

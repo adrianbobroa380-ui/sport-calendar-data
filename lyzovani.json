@@ -54,12 +54,19 @@
       "circuit": "Copper Mountain",
       "country": "USA",
       "trackTimeZone": "America/Denver",
-      "start": "2026-12-17",
+      "start": "2026-12-20",
       "end": "2026-12-20",
       "tentative": false,
-      "notes": "Světový pohár (Toyota U.S. Grand Prix) · finále lyžařů v neděli 20.12. · čas finále zatím neznámý",
+      "notes": "Světový pohár (Toyota U.S. Grand Prix) · finálové jízdy (muži i ženy) v neděli 12:00–14:00 místního času",
       "url": "https://www.fis-ski.com/freeski-park-and-pipe",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Finálové jízdy",
+          "start": "2026-12-20T19:00:00Z",
+          "durationMinutes": 120,
+          "main": true
+        }
+      ]
     },
     {
       "id": "ski-2627-alp-valgardena-dh",
@@ -616,8 +623,8 @@
       "trackTimeZone": "Europe/Zurich",
       "start": "2027-02-14",
       "end": "2027-02-14",
-      "tentative": true,
-      "notes": "MS Crans-Montana 2027 · poslední den MS, den a časy ověř",
+      "tentative": false,
+      "notes": "MS Crans-Montana 2027 · poslední den MS",
       "url": "https://www.fis-ski.com/alpine-skiing",
       "sessions": [
         {

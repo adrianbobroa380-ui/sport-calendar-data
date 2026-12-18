@@ -1222,8 +1222,8 @@
       "trackTimeZone": "Europe/Prague",
       "start": "2027-08-13",
       "end": "2027-08-15",
-      "tentative": true,
-      "notes": "ERC · přesný termín zatím nepotvrzen (tradičně v polovině srpna)",
+      "tentative": false,
+      "notes": "ERC · termín potvrzen v kalendáři ERC 2027 · asfalt",
       "url": "https://www.czechrally.com",
       "sessions": [],
       "competition": "special"

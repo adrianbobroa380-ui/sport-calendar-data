@@ -96,15 +96,15 @@
       "circuit": "Innichen / San Candido",
       "country": "Itálie",
       "trackTimeZone": "Europe/Rome",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
       "tentative": false,
-      "notes": "Světový pohár · finálové jízdy (muži i ženy) 10:30–12:00 · vánoční dvojzávod · přesunuto z 19. na 18. 12.",
+      "notes": "Světový pohár · finálové jízdy (muži i ženy) 10:15–11:45 · v pátek 18. 12. jsou jen kvalifikace · vánoční dvojzávod",
       "url": "https://www.fis-ski.com/freestyle",
       "sessions": [
         {
           "name": "Finále",
-          "start": "2026-12-18T09:30:00Z",
+          "start": "2026-12-19T09:15:00Z",
           "durationMinutes": 90,
           "main": true
         }
@@ -143,15 +143,15 @@
       "circuit": "Innichen / San Candido",
       "country": "Itálie",
       "trackTimeZone": "Europe/Rome",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
       "tentative": false,
-      "notes": "Světový pohár · finálové jízdy (muži i ženy) 10:15–11:45 · vánoční dvojzávod · přesunuto z 20. na 19. 12. (20. 12. je rezervní den)",
+      "notes": "Světový pohár · finálové jízdy (muži i ženy) 11:00–12:30 · vánoční dvojzávod",
       "url": "https://www.fis-ski.com/freestyle",
       "sessions": [
         {
           "name": "Finále",
-          "start": "2026-12-19T09:15:00Z",
+          "start": "2026-12-20T10:00:00Z",
           "durationMinutes": 90,
           "main": true
         }
@@ -177,7 +177,7 @@
         },
         {
           "name": "2. kolo",
-          "start": "2026-12-23T19:45:00Z",
+          "start": "2026-12-23T20:00:00Z",
           "durationMinutes": 75,
           "main": true
         }

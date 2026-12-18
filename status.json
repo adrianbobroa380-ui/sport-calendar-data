@@ -2,6 +2,13 @@
   "version": 1,
   "runs": [
     {
+      "task": "Ruční oprava (chat)",
+      "finishedAt": "2026-12-18T06:40:00Z",
+      "ok": true,
+      "changed": true,
+      "summary": "Opraveny chyby z ranní kontroly: skikros Innichen zpět na 19. a 20. 12. (18. 12. jsou kvalifikace), slalom Madonna 2. kolo 21:00, Como – Neapol a Monaco – PSG zatím bez času"
+    },
+    {
       "task": "Kontrola dat (po + pá)",
       "finishedAt": "2026-12-18T06:00:19Z",
       "ok": true,

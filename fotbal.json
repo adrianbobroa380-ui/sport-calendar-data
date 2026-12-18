@@ -454,16 +454,9 @@
       "start": "2027-01-24",
       "end": "2027-01-24",
       "tentative": false,
-      "notes": "Serie A · 21. kolo · soupeř z top 5 minulé sezóny",
+      "notes": "Serie A · 21. kolo · soupeř z top 5 minulé sezóny · den potvrzený, čas výkopu se upřesní",
       "url": "https://sscnapoli.it",
-      "sessions": [
-        {
-          "name": "Zápas",
-          "start": "2027-01-24T14:00:00Z",
-          "durationMinutes": 115,
-          "main": true
-        }
-      ]
+      "sessions": []
     },
     {
       "id": "fb-2627-bar-ucl-md8",
@@ -601,16 +594,9 @@
       "start": "2027-01-30",
       "end": "2027-01-30",
       "tentative": false,
-      "notes": "Ligue 1 · 18. kolo · soupeř z top 5 minulé sezóny",
+      "notes": "Ligue 1 · 18. kolo · soupeř z top 5 minulé sezóny · den potvrzený, čas výkopu se upřesní",
       "url": "https://www.asmonaco.com",
-      "sessions": [
-        {
-          "name": "Zápas",
-          "start": "2027-01-30T16:15:00Z",
-          "durationMinutes": 115,
-          "main": true
-        }
-      ]
+      "sessions": []
     },
     {
       "id": "fb-2627-bvb-bundesliga-hoffenheim-h",

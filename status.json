@@ -3,6 +3,13 @@
   "runs": [
     {
       "task": "Kontrola dat (po + pá)",
+      "finishedAt": "2026-12-18T00:58:00Z",
+      "ok": true,
+      "changed": true,
+      "summary": "Semifinále Carabao Cupu: Everton – Man City (1. zápas venku, odveta na Etihadu); doplněny časy Como – Neapol a Monaco – PSG"
+    },
+    {
+      "task": "Kontrola dat (po + pá)",
       "finishedAt": "2026-12-16T20:46:55Z",
       "ok": true,
       "changed": false,

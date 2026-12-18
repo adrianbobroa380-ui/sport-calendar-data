@@ -83,28 +83,28 @@
     {
       "id": "fb-2627-mci-carabao-sf-1",
       "competition": "fb-mancity",
-      "name": "Manchester City – soupeř (los 17. 12.)",
-      "circuit": "upřesní se po losu",
+      "name": "Everton – Manchester City",
+      "circuit": "Liverpool",
       "country": "Anglie",
       "trackTimeZone": "Europe/London",
       "start": "2027-01-13",
       "end": "2027-01-13",
       "tentative": true,
-      "notes": "Carabao Cup · semifinále · 1. zápas · hraje se v týdnu od 11. 1. · soupeř (Crystal Palace/Sunderland, Liverpool/Bournemouth nebo Everton/Fleetwood) a pořadí domácí/venku určí los 17. 12.",
+      "notes": "Carabao Cup · semifinále · 1. zápas · hraje se v týdnu od 11. 1. (Hill Dickinson Stadium) · přesný den a čas výkopu se upřesní",
       "url": "https://www.mancity.com/fixtures",
       "sessions": []
     },
     {
       "id": "fb-2627-mci-carabao-sf-2",
       "competition": "fb-mancity",
-      "name": "Manchester City – soupeř (los 17. 12.)",
-      "circuit": "upřesní se po losu",
+      "name": "Manchester City – Everton",
+      "circuit": "Etihad Stadium",
       "country": "Anglie",
       "trackTimeZone": "Europe/London",
       "start": "2027-02-03",
       "end": "2027-02-03",
       "tentative": true,
-      "notes": "Carabao Cup · semifinále · 2. zápas · hraje se v týdnu od 1. 2. · soupeř (Crystal Palace/Sunderland, Liverpool/Bournemouth nebo Everton/Fleetwood) a pořadí domácí/venku určí los 17. 12.",
+      "notes": "Carabao Cup · semifinále · 2. zápas · hraje se v týdnu od 1. 2. · přesný den a čas výkopu se upřesní · finále 21. 3. ve Wembley",
       "url": "https://www.mancity.com/fixtures",
       "sessions": []
     },
@@ -454,9 +454,16 @@
       "start": "2027-01-24",
       "end": "2027-01-24",
       "tentative": false,
-      "notes": "Serie A · 21. kolo · soupeř z top 5 minulé sezóny · den potvrzený, čas výkopu se upřesní",
+      "notes": "Serie A · 21. kolo · soupeř z top 5 minulé sezóny",
       "url": "https://sscnapoli.it",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-24T14:00:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
     },
     {
       "id": "fb-2627-bar-ucl-md8",
@@ -594,9 +601,16 @@
       "start": "2027-01-30",
       "end": "2027-01-30",
       "tentative": false,
-      "notes": "Ligue 1 · 18. kolo · soupeř z top 5 minulé sezóny · den potvrzený, čas výkopu se upřesní",
+      "notes": "Ligue 1 · 18. kolo · soupeř z top 5 minulé sezóny",
       "url": "https://www.asmonaco.com",
-      "sessions": []
+      "sessions": [
+        {
+          "name": "Zápas",
+          "start": "2027-01-30T16:15:00Z",
+          "durationMinutes": 115,
+          "main": true
+        }
+      ]
     },
     {
       "id": "fb-2627-bvb-bundesliga-hoffenheim-h",
